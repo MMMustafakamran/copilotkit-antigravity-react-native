@@ -24,8 +24,9 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
   - **8332**: page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with a Python agent
   - **8333**: Python agent server (backend/agent_server.py)
   - **8339**: device mirror (autorecorder/actions/android-mirror.ts, started by the recorder): the emulator screen as the demo window
-- Keys: `OPENAI_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
-- No Gemini key yet: Antigravity runs only on Gemini, so agent pages fail until a GOOGLE_API_KEY / GEMINI_API_KEY secret is added; not filmed until then.
+- Keys: `GEMINI_API_KEY`, `OPENAI_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
+- Antigravity runs only on Gemini: GEMINI_API_KEY (backend/.env) for the guide agents; OPENAI_API_KEY (MyCopilotApp/.env) for the quickstart's built-in agent. Without a GEMINI_API_KEY secret the agent pages fail on their first model call; not filmed until it is added.
+- Env files: backend/.env (GEMINI_API_KEY, ANTIGRAVITY_WORKSPACE, ANTIGRAVITY_SAVE_DIR) and MyCopilotApp/.env (OPENAI_API_KEY).
 - The app is `MyCopilotApp/` (React Native CLI, Android). Each doc page is a screen in `MyCopilotApp/pages/<id>/`, opened with the deep link `copilotqa://page/<id>` (harness router `MyCopilotApp/App.tsx`).
 - The recorder films the doc and the code in Chromium and the demo on the Android emulator: `autorecorder/actions/android-mirror.ts` (started by `npm run record`) shows the screen in the demo window and `autorecorder/actions/android.actions.ts` drives the app over adb.
 - Probe on the emulator with `cd autorecorder && npm run probe -- <ids>` (tools/probe-android.mts; prompts and steps in tools/probe-prompts.json). One emulator runs one page at a time.
