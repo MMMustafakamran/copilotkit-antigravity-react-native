@@ -1,0 +1,499 @@
+{
+ "framework": "Google Antigravity",
+ "ui": "react-native",
+ "repo": "copilotkit-antigravity-react-native",
+ "quickstartBlocked": "quickstart only registers a built-in OpenAI agent; no Antigravity agent server is given",
+ "docBase": "https://docs.copilotkit.ai/react-native/google-antigravity/",
+ "versions": {
+  "@copilotkit/react-native": "1.90.2",
+  "@copilotkit/runtime": "1.90.2",
+  "@ag-ui/client": "1.0.5",
+  "react-native": "0.88.1",
+  "react": "19.3.0",
+  "expo": "58.0.26",
+  "@babel/core": "7.29.13",
+  "react-native-worklets": "0.14.0",
+  "ag-ui-antigravity": "0.2.1",
+  "google-antigravity": "0.1.24",
+  "google-genai": "3.6.1"
+ },
+ "testedContext": {
+  "os": "Microsoft Windows 11 Pro",
+  "packageManager": "npm 12 (Node 26.7.0)",
+  "device": "Android emulator, API 36 x86_64"
+ },
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "React Native",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    1,
+    3
+   ],
+   "notes": [
+    "Issue: only registers a built-in OpenAI agent, never connects the Antigravity agent."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "prebuilt-components",
+   "label": "Prebuilt Components",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "prebuilt-components",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    4,
+    5,
+    15
+   ],
+   "notes": [
+    "Note: native peers install and streamdown Bundle Mode setup not shown."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "markdown",
+   "label": "Markdown Rendering",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/markdown",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    4,
+    5,
+    15
+   ],
+   "notes": [
+    "Note: same native peers / Bundle Mode gap as Prebuilt Components."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "headless-ui",
+   "label": "Headless UI",
+   "kind": "guide",
+   "group": "Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "multimodal-attachments",
+   "label": "Multimodal Attachments",
+   "kind": "guide",
+   "group": "Chat",
+   "child": true,
+   "docPath": "multimodal-attachments",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    9
+   ],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    4,
+    6
+   ],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "generative-ui",
+   "label": "Overview",
+   "kind": "guide",
+   "group": "Generative UI",
+   "child": false,
+   "docPath": "generative-ui",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: overview page, no code to run."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    4,
+    7
+   ],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    2
+   ],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": false,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "shared-state-rendering",
+   "label": "Render agent state in your app",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/rendering-in-app",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    4
+   ],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "agent-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Shared state",
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "hitl",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": false,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    10
+   ],
+   "notes": [
+    "Issue: tapping a slot does nothing, no resume request, card stays open."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: page says not available for Google Antigravity yet."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "hitl-headless",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    12
+   ],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "governed-actions",
+   "label": "Governed Action Approval UI",
+   "kind": "guide",
+   "group": "Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    13
+   ],
+   "notes": [],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": null,
+   "child": false,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: WebMCP is a no-op on React Native."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": null,
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    14
+   ],
+   "notes": [
+    "Issue: delegation log is React web code only, httpx install not mentioned."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "concepts-architecture",
+   "label": "Architecture",
+   "kind": "guide",
+   "group": "Concepts",
+   "child": false,
+   "docPath": "concepts/architecture",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: concept page, no code to run."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "concepts-generative-ui-overview",
+   "label": "Generative UI",
+   "kind": "guide",
+   "group": "Concepts",
+   "child": false,
+   "docPath": "concepts/generative-ui-overview",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: concept page, no code to run."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "concepts-oss-vs-enterprise",
+   "label": "Open source vs Intelligence",
+   "kind": "guide",
+   "group": "Concepts",
+   "child": false,
+   "docPath": "concepts/oss-vs-enterprise",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: concept page, no code to run."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "agentic-protocols",
+   "label": "Agentic Protocols",
+   "kind": "guide",
+   "group": "Concepts",
+   "child": false,
+   "docPath": "agentic-protocols",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: concept page, no code to run."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "agentic-protocols-ag-ui",
+   "label": "AG-UI",
+   "kind": "guide",
+   "group": "Concepts",
+   "child": true,
+   "docPath": "agentic-protocols/ag-ui",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: concept page, no code to run."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "agentic-protocols-ag-ui-middleware",
+   "label": "AG-UI Middleware",
+   "kind": "guide",
+   "group": "Concepts",
+   "child": true,
+   "docPath": "agentic-protocols/ag-ui-middleware",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: runtime-side concept page (Next.js route code, not React Native); not built yet."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "agentic-protocols-mcp",
+   "label": "MCP",
+   "kind": "guide",
+   "group": "Concepts",
+   "child": true,
+   "docPath": "agentic-protocols/mcp",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: runtime-side concept page (Next.js route code, not React Native); not built yet."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "agentic-protocols-a2a",
+   "label": "A2A",
+   "kind": "guide",
+   "group": "Concepts",
+   "child": true,
+   "docPath": "agentic-protocols/a2a",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "Note: concept page, no code to run."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "inspector",
+   "label": "Inspector",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": false,
+   "docPath": "inspector",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false,
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  },
+  {
+   "id": "vs-code-extension",
+   "label": "VS Code Extension",
+   "kind": "guide",
+   "group": "Debugging",
+   "child": false,
+   "docPath": "vs-code-extension",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false,
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  },
+  {
+   "id": "runtime-server-adapter",
+   "label": "Deploy to any runtime",
+   "kind": "guide",
+   "group": "Runtime",
+   "child": false,
+   "docPath": "runtime-server-adapter",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [],
+   "links": [],
+   "probed": false,
+   "excluded": "Backend section of the docs sidebar: out of scope (QA-RULES §9)"
+  }
+ ]
+}
